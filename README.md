@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hey there! 👋 I'm Akshat
 
-<!--
-**Akshat-Frost/Akshat-Frost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE (AI & ML) Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in programming, artificial intelligence, machine learning, and exploring new technologies.
+
+I'm currently building my programming fundamentals, working on projects, and learning something new every day.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (AI & ML).
+- 💻 Interested in AI, Machine Learning, and Software Development.
+- 🌱 Currently learning C++, Python, and Data Structures.
+- ☁️ Exploring Google Cloud technologies.
+- 🚀 Focused on improving my problem-solving and development skills.
+
+---
+
+### 🛠️ Languages & Technologies
+
+- Python
+- C++
+- SQL
+- Google Cloud
+
+---
+
+### 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Artificial Intelligence & Machine Learning
+- Web Development
+
+---
+
+### 🏆 Certifications & Learning
+
+- Google Cloud Skills Boost – Completed learning activities.
+- GeeksforGeeks – Technical learning and practice.
+
+---
+
+### 🚀 Projects
+
+I'm currently working on building my project portfolio.
+
+Stay tuned for upcoming projects!
+
+---
+
+### 🌐 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/akshat-frost)
+- GitHub: [My GitHub Profile](https://github.com/Akshat-Frost)
+
+---
+
+⭐ Thanks for visiting my profile!
